@@ -1,0 +1,12 @@
+fastapi[all]
+uvicorn
+pydantic
+prisma
+crewai
+crewai[tools]
+python-multipart
+python-dotenv
+requests
+aiohttp
+asyncpg
+# Add other dependencies as needed
